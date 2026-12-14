@@ -1,8 +1,12 @@
 {
 	"folders": [
-		{
-			"path": "."
-		}
+        {
+            "path": "."
+        },
+        {
+            "name": "AnimatronicEyes",
+            "path": "../../PlatformIO/Projects/AnimatronicEyes"
+        }
     ],
     "settings": {
         "python.defaultInterpreterPath": "C:\\Users\\ktale\\anaconda3\\envs\\agpenv"
